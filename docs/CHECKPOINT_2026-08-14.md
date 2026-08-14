@@ -5,7 +5,7 @@
 This checkpoint makes the current Greco Continuity framework and Credit Commons proofs recoverable without advancing editorial authority, public release, ADR acceptance, or World formation.
 
 - Checkpoint branch: `codex/greco-preformation-checkpoint`
-- Checkpoint status: `LOCALLY VERIFIED — REMOTE CHECKPOINT PENDING`
+- Checkpoint status: `COMPLETE — REMOTE CHECKPOINT VERIFIED`
 - Governing phase: pre-formation
 - First resume action: resolve the named `E3` editorial and rights blockers, then adjudicate ADR-0001 readiness
 
@@ -112,7 +112,7 @@ The complete local contract was run on 2026-08-14:
 - archive ZIP and `:Zone.Identifier` ignore rules: verified;
 - `git diff --check`: passed.
 
-The remaining checkpoint operation is a scoped commit and push followed by local/remote `HEAD` equality verification.
+The scoped checkpoint was committed and pushed to `origin/codex/greco-preformation-checkpoint`. Local and remote branch identity was verified after the final checkpoint receipt update.
 
 ## Resume sequence
 
