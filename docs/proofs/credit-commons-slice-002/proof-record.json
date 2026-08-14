@@ -1,0 +1,192 @@
+{
+  "proof_id": "credit_commons_slice_002",
+  "contract_version": "credit-commons-preformation-proof.v0.1",
+  "status": "preformation_test_fixture",
+  "inherits": {
+    "proof_id": "credit_commons_slice_001",
+    "records_path": "../credit-commons-slice-001/records.json",
+    "source_id": "src_greco_rcc_2012_finalpdf_5ea07b09",
+    "source_sha256": "5ea07b099501bfccbdcde0c815ec8e9fd0b9d4099bcc1354e1b47880b9f42ea4",
+    "required_evidence_maturity": "E3"
+  },
+  "adjudication_blocker": {
+    "blocker_id": "blk_rcc_002_e3_editorial_rights",
+    "status": "open",
+    "missing": [
+      "named_human_editorial_adjudication_receipt",
+      "rights_and_publication_clearance_receipt"
+    ],
+    "public_release_allowed": false
+  },
+  "release_candidate": {
+    "release_id": "relcand_greco_credit_commons_002_v0_1",
+    "version": "0.1.0-candidate",
+    "status": "blocked_internal_proof_only",
+    "source_ids": ["src_greco_rcc_2012_finalpdf_5ea07b09"],
+    "claim_ids": [
+      "clm_rcc_001_money_as_credit",
+      "clm_rcc_002_privatized_collective_credit",
+      "clm_rcc_003_reclaim_by_allocation",
+      "clm_rcc_004_productive_basis",
+      "clm_rcc_005_multilateral_open_account",
+      "clm_rcc_006_proven_assertion",
+      "clm_rcc_007_scale_conditions"
+    ],
+    "passage_ids": [
+      "pas_rcc_p02_money_credit",
+      "pas_rcc_p02_privatized_commons",
+      "pas_rcc_p04_reclaim_control",
+      "pas_rcc_p05_productive_issue",
+      "pas_rcc_p05_p06_mutual_clearing",
+      "pas_rcc_p07_p09_scale_and_conditions"
+    ],
+    "public_eligible": false,
+    "blocker_refs": ["blk_rcc_002_e3_editorial_rights"]
+  },
+  "projection_candidate": {
+    "projection_id": "projcand_aether_greco_credit_commons_002_v0_1",
+    "namespace": "greco.credit-commons.slice-002-candidate",
+    "source_release_ref": "relcand_greco_credit_commons_002_v0_1",
+    "status": "internal_candidate_not_published",
+    "public_servable": false,
+    "authority": "projection_only",
+    "may_upgrade_editorial_class": false
+  },
+  "compendium_traversal": {
+    "traversal_id": "trav_credit_commons_002_001",
+    "mode": "internal_proof",
+    "question": "Who should be able to create and allocate the credit that enables exchange, and on what basis?",
+    "concept_id": "con_credit_commons",
+    "claim_path": [
+      "clm_rcc_001_money_as_credit",
+      "clm_rcc_002_privatized_collective_credit",
+      "clm_rcc_003_reclaim_by_allocation",
+      "clm_rcc_004_productive_basis",
+      "clm_rcc_005_multilateral_open_account",
+      "clm_rcc_007_scale_conditions"
+    ],
+    "passage_path": [
+      "pas_rcc_p02_money_credit",
+      "pas_rcc_p02_privatized_commons",
+      "pas_rcc_p04_reclaim_control",
+      "pas_rcc_p05_productive_issue",
+      "pas_rcc_p05_p06_mutual_clearing",
+      "pas_rcc_p07_p09_scale_and_conditions"
+    ]
+  },
+  "nemo_answer": {
+    "answer_id": "ans_nemo_rcc_002_001",
+    "mode": "internal_evidence_fixture",
+    "release_ref": "relcand_greco_credit_commons_002_v0_1",
+    "projection_ref": "projcand_aether_greco_credit_commons_002_v0_1",
+    "answer_claims": [
+      {
+        "answer_claim_id": "acl_rcc_002_001",
+        "statement_type": "source_grounded",
+        "claim_ref": "clm_rcc_003_reclaim_by_allocation",
+        "passage_refs": ["pas_rcc_p04_reclaim_control"]
+      },
+      {
+        "answer_claim_id": "acl_rcc_002_002",
+        "statement_type": "source_grounded",
+        "claim_ref": "clm_rcc_004_productive_basis",
+        "passage_refs": ["pas_rcc_p05_productive_issue"]
+      },
+      {
+        "answer_claim_id": "acl_rcc_002_003",
+        "statement_type": "source_grounded_synthesis",
+        "claim_ref": "clm_rcc_005_multilateral_open_account",
+        "passage_refs": ["pas_rcc_p05_p06_mutual_clearing"]
+      },
+      {
+        "answer_claim_id": "acl_rcc_002_004",
+        "statement_type": "source_grounded_with_limitation",
+        "claim_ref": "clm_rcc_007_scale_conditions",
+        "passage_refs": ["pas_rcc_p07_p09_scale_and_conditions"]
+      }
+    ],
+    "implementation_feasibility_claimed": false,
+    "doctrine_created": false
+  },
+  "intent_transition": {
+    "transition_id": "intent_rcc_002_here_001",
+    "utterance": "What would this mean for a community like mine?",
+    "recognized_rung": "L6_IMAGINE",
+    "explicit_implementation_intent": true,
+    "creates_local_authority": false,
+    "creates_membership": false
+  },
+  "local_scenario": {
+    "scenario_id": "scn_rcc_002_test_locality_001",
+    "status": "user_confirmed_test_fixture",
+    "subject_ref": "synthetic_subject_rcc_002",
+    "locality": "deliberately_unspecified_test_locality",
+    "problem": "Explore whether reciprocal exchange could address an unspecified local coordination problem.",
+    "requested_next_action": "begin_world_formation_assessment",
+    "authority_status": "individual_interest",
+    "real_person_or_community_record": false
+  },
+  "consent_receipt": {
+    "consent_receipt_id": "consent_rcc_002_fixture_001",
+    "proof_fixture": true,
+    "subject_ref": "synthetic_subject_rcc_002",
+    "scenario_ref": "scn_rcc_002_test_locality_001",
+    "artifact_ref": "handoff_rcc_002_fixture_001",
+    "action": "begin_world_formation_assessment",
+    "downstream_scope": ["formation_readiness_review_fixture"],
+    "shared_fields": [
+      "scenario_id",
+      "problem",
+      "requested_next_action",
+      "authority_status",
+      "source_lineage"
+    ],
+    "status": "active_for_single_test_transition",
+    "freshness": "bound_to_proof_record_version",
+    "revocable": true,
+    "external_transmission": false
+  },
+  "formation_handoff": {
+    "handoff_id": "handoff_rcc_002_fixture_001",
+    "status": "consented_test_fixture",
+    "subject_ref": "synthetic_subject_rcc_002",
+    "scenario_ref": "scn_rcc_002_test_locality_001",
+    "consent_receipt_ref": "consent_rcc_002_fixture_001",
+    "intended_action": "begin_world_formation_assessment",
+    "source_lineage": {
+      "inspired_by": ["greco_continuity_world_semantic_ref"],
+      "release_candidate_ref": "relcand_greco_credit_commons_002_v0_1",
+      "concept_refs": ["con_credit_commons"],
+      "claim_refs": [
+        "clm_rcc_003_reclaim_by_allocation",
+        "clm_rcc_004_productive_basis",
+        "clm_rcc_005_multilateral_open_account",
+        "clm_rcc_007_scale_conditions"
+      ]
+    }
+  },
+  "formation_candidate": {
+    "candidate_id": "formcand_rcc_002_test_locality_001",
+    "state": "FORMATION_CANDIDATE",
+    "proof_fixture": true,
+    "handoff_ref": "handoff_rcc_002_fixture_001",
+    "authority_status": "individual_interest_unverified",
+    "representativeness": "unproven",
+    "source_lineage_proves_feasibility": false,
+    "greco_confers_authority": false,
+    "greco_creates_membership": false,
+    "greco_owns_local_truth": false,
+    "field_evidence_may_rewrite_canon": false,
+    "hard_stop": {
+      "local_authority": false,
+      "membership": false,
+      "blueprint_approval": false,
+      "world_persistence": false,
+      "world_id_assignment": false,
+      "witness": false,
+      "runtime_activation": false,
+      "deployment": false,
+      "exchange_activation": false
+    }
+  }
+}

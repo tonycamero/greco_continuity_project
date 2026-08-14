@@ -26,3 +26,7 @@ __pycache__/
 
 # Local execution receipts
 app/data/execution-log.json
+
+# Local archival custody binaries
+/docs/archives/*.zip
+*:Zone.Identifier

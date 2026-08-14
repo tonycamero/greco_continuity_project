@@ -4,6 +4,10 @@ This repository is the operating base for the Greco Continuity Project.
 
 The project began as publishing support for Thomas H. Greco Jr.'s revised work, but its real scope is larger: preserve the lineage, move the book with publisher confidence, and build the relationship and knowledge infrastructure needed for the work to travel into adjacent generations and fields.
 
+## Development Framework
+
+The comprehensive vision-to-implementation framework is maintained in [`docs/README.md`](docs/README.md). It governs archive ingestion, the evidence and authority model, the public intellectual compendium, Ask Nemo, the Emergence Sequence handoff, deployment interfaces, governance, phased delivery, and verification.
+
 ## Operating Premise
 
 The scarce resource is judgment, not message volume.
@@ -80,4 +84,4 @@ Artifacts
 Execution
 ```
 
-The Greco Continuity Project is the first tenant. The deeper pattern is a lineage OS.
+The Greco Continuity Project is the originating World and first bounded context served by this lineage OS. Worlds it helps incubate are independently governed siblings, not tenants or subordinate instances.
