@@ -14,6 +14,8 @@ The continuity project is not complete when Greco’s work is preserved or publi
 
 The institution carrying that continuity is the **Greco Continuity World**. It is a bounded context of shared meaning, stewardship, memory, recognition, and recurring practice—not only a corpus product or implementation funnel. See the [Worlds Builder crosswalk](./12-worlds-builder-crosswalk.md).
 
+Greco is the first proving World for a reusable [World Knowledge and Continuity substrate](./15-world-knowledge-continuity-substrate.md). The substrate is a project capability; Greco-specific corpus, authority, ontology, vocabulary, and inquiry behavior remain World-profile configuration rather than shared platform assumptions.
+
 The institutional loop is:
 
 ```text

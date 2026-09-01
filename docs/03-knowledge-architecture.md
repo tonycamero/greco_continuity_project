@@ -2,6 +2,8 @@
 
 ## Core topology
 
+This topology is part of the generic World Knowledge kernel. Greco-specific labels, concepts, people, public questions, and authority classes enter through a versioned World profile.
+
 The knowledge system is not document-centered. Documents remain preserved sources, while the navigable layer connects questions, passages, claims, concepts, people, and implementation.
 
 ```text
@@ -29,6 +31,8 @@ Person ──created/contributed to──> Work
 ```
 
 ## Atomic records
+
+Every authoritative assertion is resolved in an explicit World context. The substrate treats **passage as the atomic evidence unit** and **claim as the atomic reasoning unit**.
 
 ### Person
 
@@ -80,6 +84,8 @@ A durable intellectual subject with:
 
 A concept is not a keyword. Keyword matches may propose concept links but may not ratify them.
 
+A concept also MUST preserve attributed uses and definitions rather than assuming one universal meaning. Cross-World concept linkage records overlap, translation, or asserted equivalence; it does not silently merge local definitions.
+
 ### Relationship assertion
 
 An evidence-bearing edge such as:
@@ -98,6 +104,8 @@ An evidence-bearing edge such as:
 - observed-in.
 
 Each relationship MUST identify its asserting agent, supporting evidence, confidence, and adjudication state.
+
+Temporal and developmental relations SHOULD include `refines`, `qualifies`, `supersedes`, and unresolved `contradicts` so that a corpus is not flattened into a timeless final answer.
 
 ### Question
 
@@ -182,5 +190,7 @@ The first implementation SHOULD support only:
 - concept proposal;
 - human adjudication;
 - exact citation rendering.
+
+It MUST also support a minimal `WorldProfile`, World-scoped authority policy, and a non-Greco fixture sufficient to run the Greco Removal and Sovereignty tests. This does not authorize speculative universal ontology or broad multi-World tenancy.
 
 Person expansion, cross-thinker topology, scenarios, deployment, and field observations should build on this spine rather than block it.

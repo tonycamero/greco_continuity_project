@@ -23,6 +23,7 @@ Architecture Decision Records (ADRs) preserve consequential project choices, the
 - [ADR-0001: Adopt the continuity loop as the governing product architecture](./ADR-0001-continuity-loop.md) — `PROPOSED`
 - [ADR-0001 readiness assessment — 2026-08-14](./ADR-0001-READINESS-2026-08-14.md) — `NOT READY FOR ACCEPTANCE`; assessment only
 - [ADR-0002: Recognize Greco Continuity as a World and incubate sovereign sibling Worlds](./ADR-0002-greco-world-and-sovereign-siblings.md) — `ACCEPTED — SEMANTIC ARCHITECTURE ONLY`
+- [ADR-0003: Build reusable World Knowledge and Continuity infrastructure](./ADR-0003-world-knowledge-continuity-substrate.md) — `ACCEPTED — ARCHITECTURAL CONSTRAINT (GENERIC/PROFILE BOUNDARY ONLY)`
 
 ## Template
 

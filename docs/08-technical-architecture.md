@@ -8,6 +8,8 @@ Specific infrastructure vendors, databases, models, and hosting choices require 
 
 The architecture is subordinate to the [Worlds Builder crosswalk](./12-worlds-builder-crosswalk.md). It MUST extend or integrate with current Scend Worlds ownership and earned seams rather than silently building a parallel Aether, Nemo, private-continuity, or Worlds Builder authority stack.
 
+It is also governed by the [World Knowledge and Continuity substrate](./15-world-knowledge-continuity-substrate.md). Reusable schemas and services resolve an explicit World profile; Greco-specific semantics remain configuration and reference-application content.
+
 ## Architectural principles
 
 1. Originals are immutable; derivatives are reproducible.
@@ -23,8 +25,13 @@ The architecture is subordinate to the [Worlds Builder crosswalk](./12-worlds-bu
 11. The Greco editorial ledger and Aether public projection are separate authorities.
 12. The Greco Continuity World and each local sibling have distinct organism identity, authority, membership, memory, and receipts.
 13. Cross-World links carry provenance and coordination scope, not hierarchy or inferred equivalence.
+14. Passage is the atomic evidence unit; claim is the atomic reasoning unit.
+15. Generic infrastructure MUST pass Greco Removal and Sovereignty tests.
+16. World profiles configure authority, ontology, evidence, publication, contribution, Nemo, memory, and boundary behavior without becoming arbitrary code execution.
 
 ## Logical system map
+
+This is the Greco reference instantiation. The underlying services accept explicit World and policy context; Greco-specific sources, labels, ontology, and experience are supplied by the Greco profile.
 
 ```text
 Greco Archive Intake
@@ -69,6 +76,12 @@ Preservation Store ----> Extraction Workers ----> Review Queue
 ```
 
 ## Bounded contexts
+
+### World profile and policy resolution
+
+Owns versioned World identity, constitution references, enabled capabilities, authority domains, evidence and release policies, ontology/vocabulary bindings, Compendium projection, Nemo policy, and boundary rules. It does not own any World’s corpus or make local authority decisions.
+
+Every read, contribution, adjudication, release, answer, correction, or handoff MUST identify the governing World and policy version.
 
 ### Preservation
 

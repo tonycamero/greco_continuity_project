@@ -53,6 +53,17 @@ Prove the narrow claim appropriate to each layer while preventing weaker evidenc
 - negative tests proving that deployments, observations, Field Insights, popularity, and commercial outcomes cannot create or modify Greco Canon or Doctrine;
 - negative tests proving that Greco Canon or Doctrine cannot be substituted for local feasibility, authorization, safety, or effectiveness evidence.
 
+### Reusable World substrate
+
+- **Greco Removal Test:** replace the Greco profile with a minimal non-Greco profile; fundamental schemas, validation, services, APIs, UI primitives, and Nemo reasoning remain coherent;
+- **Sovereignty Test:** a second World defines different authority classes, evidence rules, ontology, public labels, contribution policy, release thresholds, Nemo behavior, memory, and exit without Greco dependency;
+- generic storage and contracts contain no required Greco IDs, people, concepts, roles, or labels;
+- every authority-bearing operation resolves exact World and policy versions;
+- a World-specific display label cannot change generic evidence maturity or statement form;
+- cross-World concept linkage cannot silently merge meaning or infer equivalence;
+- shared infrastructure cannot issue local authority merely because it hosts or provisions the World;
+- World data, policy, releases, and lawful history have an export and exit path.
+
 ### Rights and privacy
 
 - public retrieval cannot expose restricted passages;
@@ -83,6 +94,9 @@ Prove the narrow claim appropriate to each layer while preventing weaker evidenc
 - prompt-injection resistance from archived documents;
 - no restricted-content leakage;
 - reproducibility from recorded release, model, prompt/policy, and evidence set.
+- active-World and policy resolution before retrieval;
+- rejection of cross-World evidence or authority not admitted by explicit policy;
+- correct behavior under a non-Greco test profile without hard-coded Greco vocabulary.
 
 ### Emergence and handoff
 

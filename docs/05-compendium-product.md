@@ -6,6 +6,8 @@ The public site is a living intellectual compendium organized around human quest
 
 Greco is the foundational corpus, not the only possible endpoint.
 
+Compendium is a configurable World capability, not a Greco-specific product primitive. Generic surfaces operate on World-scoped released records and policy; the Greco profile supplies its corpus, vocabulary, questions, labels, rights, and public navigation.
+
 ## Primary information architecture
 
 ### Questions

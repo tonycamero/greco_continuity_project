@@ -1,0 +1,258 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "bounded-continuity-contributor-state",
+  "status": "WORKING REGISTER — NOT AUTHORITY LEDGER",
+  "last_reconciled": "2026-09-01",
+  "world_context": "greco-continuity-semantic-context",
+  "world_formation_status": "NOT_FORMED",
+  "authority_rule": "Everyone may contribute signal. Not everyone contributes authority.",
+  "authority_scope_fields": [
+    "world",
+    "domain",
+    "authority_type",
+    "evidence_basis",
+    "issuer",
+    "validity_period",
+    "revocation_state"
+  ],
+  "state_axes": [
+    "relationship_stage",
+    "contribution_signal",
+    "authority_status",
+    "contact_verification",
+    "consent_opt_in",
+    "public_interaction",
+    "follow_up_need"
+  ],
+  "records": [
+    {
+      "id": "person-ken-richings",
+      "display_name": "Ken Richings",
+      "relationship_stage": "ACTIVE_COLLABORATOR_CONTINUITY_STAKEHOLDER",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["personal_recollection", "related_work", "public_continuity_statement"],
+        "summary": "Authored/signed a continuity document and is identified in the current project context as an active collaborator and continuity stakeholder.",
+        "evidence_basis": [
+          "docs/archives/THG-The Work Continues _kr.docx",
+          "project-owner-provided current context dated 2026-09-01"
+        ]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "NOT_ADJUDICATED",
+        "world": "greco-continuity-semantic-context",
+        "domain": "continuity stewardship (candidate scope only)",
+        "authority_type": "stakeholder or contributor review (candidate scope only)",
+        "evidence_basis": "role and document authorship/signature require separate confirmation",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "ASSERTED_IDENTITY_PENDING_CONFIRMATION",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "CONTINUITY_DOCUMENT_PRESENT; PUBLIC_ANNOUNCEMENT_STATUS_REPORTED_CURRENT_CONTEXT",
+      "follow_up_need": "Confirm identity/role, custody, permissions, and the boundary between collaboration and any future authority decision."
+    },
+    {
+      "id": "person-paul-greco",
+      "display_name": "Paul Greco",
+      "relationship_stage": "FAMILY_CONTINUITY_STAKEHOLDER",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["personal_recollection", "continuity_context"],
+        "summary": "Family and continuity-stakeholder signal reported in the current project context.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "NOT_ADJUDICATED",
+        "world": "greco-continuity-semantic-context",
+        "domain": null,
+        "authority_type": null,
+        "evidence_basis": "family/continuity relationship is not an authority decision",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "NOT_RECORDED",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "NONE_REGISTERED",
+      "follow_up_need": "Keep family relationship, consent, rights, and any future decision role separate and explicitly evidenced."
+    },
+    {
+      "id": "person-peter-larochelle",
+      "display_name": "Peter LaRochelle",
+      "relationship_stage": "ACTIVE_RELATIONSHIP",
+      "legacy_app_stage": "Research",
+      "contribution_signal": {
+        "status": "RELATIONSHIP_SIGNAL",
+        "types": ["related_work", "question"],
+        "summary": "Current context identifies an active relationship; the existing app seed still says Research and is not silently overwritten.",
+        "evidence_basis": [
+          "data/greco_relationships_hydrated.csv",
+          "project-owner-provided current context dated 2026-09-01"
+        ]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "NOT_ADJUDICATED",
+        "world": "greco-continuity-semantic-context",
+        "domain": "Schumacher/local-currency continuity (candidate scope only)",
+        "authority_type": "conversation or related-work contribution (candidate scope only)",
+        "evidence_basis": "active relationship signal; no authority adjudication recorded",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "LEGACY_RECORD_PRESENT_CURRENT_STATE_REQUIRES_CONFIRMATION",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "NONE_REGISTERED",
+      "follow_up_need": "Verify the current relationship signal before changing the app seed or making a contribution ask."
+    },
+    {
+      "id": "person-lubo-jankovic",
+      "display_name": "Prof. Lubo Jankovic",
+      "relationship_stage": "PUBLIC_CONTRIBUTION_INTEREST",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["related_work", "personal_recollection", "question"],
+        "summary": "Public willingness to contribute and a direct Thomas relationship are reported; this is a contributor-candidate signal only.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "CANDIDATE_SCOPE_ONLY",
+        "world": "greco-continuity-semantic-context",
+        "domain": "lineage/domain contribution (not adjudicated)",
+        "authority_type": "contributor or reviewer (candidate scope only)",
+        "evidence_basis": "reported public willingness and direct Thomas relationship",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "PUBLIC_SIGNAL_REPORTED_SOURCE_NOT_REGISTERED",
+      "consent_opt_in": "WILLINGNESS_REPORTED_NOT_FORMAL_OPT_IN",
+      "public_interaction": "PUBLIC_WILLINGNESS_TO_CONTRIBUTE_REPORTED",
+      "follow_up_need": "Capture the exact public source and invite a bounded contribution with explicit terms; do not infer authority."
+    },
+    {
+      "id": "person-michel-rauchs",
+      "display_name": "Michel Rauchs",
+      "relationship_stage": "SOURCE_GROUNDED_PUBLIC_CONTRIBUTOR_CANDIDATE",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["related_work", "critique", "question"],
+        "summary": "A source-grounded public contribution and contributor-candidate signal are reported in the current context.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "CANDIDATE_SCOPE_ONLY",
+        "world": "greco-continuity-semantic-context",
+        "domain": "related work or critique (not adjudicated)",
+        "authority_type": "contributor or critic (candidate scope only)",
+        "evidence_basis": "source-grounded public contribution reported; source record not yet registered",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "PUBLIC_SOURCE_REPORTED_SOURCE_RECORD_PENDING",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "SOURCE_GROUNDED_PUBLIC_CONTRIBUTION_REPORTED",
+      "follow_up_need": "Register the exact source and rights basis before quoting, classifying, or inviting further contribution."
+    },
+    {
+      "id": "person-john-g-root-jr",
+      "display_name": "John G. Root Jr.",
+      "relationship_stage": "PRACTITIONER_NETWORK_CONTRIBUTOR_CANDIDATE",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["related_work", "implementation_evidence", "question"],
+        "summary": "Practitioner/network contribution interest is reported; no implementation claim or authority follows.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "CANDIDATE_SCOPE_ONLY",
+        "world": "greco-continuity-semantic-context",
+        "domain": "practitioner/network experience (not adjudicated)",
+        "authority_type": "field contributor (candidate scope only)",
+        "evidence_basis": "practitioner/network signal reported; no field record registered",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "NOT_REGISTERED",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "INTEREST_REPORTED_NOT_SOURCE_REGISTERED",
+      "follow_up_need": "Keep any practice evidence bounded, attributed, consented, and separate from Greco Canon or Doctrine."
+    },
+    {
+      "id": "person-hubertus",
+      "display_name": "Hubertus",
+      "relationship_stage": "CRITIC_CONTRIBUTOR_SIGNAL",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["critique", "related_work", "question"],
+        "summary": "Critic/contributor interest is reported in the current context.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "NOT_ADJUDICATED",
+        "world": "greco-continuity-semantic-context",
+        "domain": "critique or related work (not adjudicated)",
+        "authority_type": "critic or contributor (candidate scope only)",
+        "evidence_basis": "critic/contributor signal reported",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "NOT_REGISTERED",
+      "consent_opt_in": "NOT_RECORDED",
+      "public_interaction": "CRITIC_CONTRIBUTOR_SIGNAL_REPORTED",
+      "follow_up_need": "Seek the exact public interaction before turning this into a relationship or contribution record."
+    },
+    {
+      "id": "person-jens-martignoni",
+      "display_name": "Jens Martignoni",
+      "relationship_stage": "CONTINUITY_PARTICIPATION_INTEREST",
+      "contribution_signal": {
+        "status": "PRESENT",
+        "types": ["related_work", "question"],
+        "summary": "Continuity participation interest is reported in the current context.",
+        "evidence_basis": ["project-owner-provided current context dated 2026-09-01"]
+      },
+      "authority_status": "NO_AUTHORITY_GRANT",
+      "candidate_authority_scope": {
+        "status": "NOT_ADJUDICATED",
+        "world": "greco-continuity-semantic-context",
+        "domain": null,
+        "authority_type": "participant or contributor (candidate scope only)",
+        "evidence_basis": "continuity participation interest reported",
+        "issuer": null,
+        "validity_period": null,
+        "revocation_state": "NO_GRANT"
+      },
+      "contact_verification": "NOT_REGISTERED",
+      "consent_opt_in": "INTEREST_REPORTED_NOT_FORMAL_OPT_IN",
+      "public_interaction": "PARTICIPATION_INTEREST_REPORTED",
+      "follow_up_need": "Offer an explicit opt-in path with scope and withdrawal terms; do not infer membership or authority."
+    }
+  ],
+  "pending_relationship_signals": [
+    {"name": "Martin K.", "state": "PENDING_COMMENT_HISTORY_RESEARCH"},
+    {"name": "Steve", "state": "PENDING_COMMENT_HISTORY_RESEARCH"},
+    {"name": "Reed Kinney / Mark Kinney", "state": "PENDING_COMMENT_HISTORY_RESEARCH"},
+    {"name": "Mike Aldana", "state": "PENDING_COMMENT_HISTORY_RESEARCH"},
+    {"name": "EddieC", "state": "PENDING_COMMENT_HISTORY_RESEARCH"},
+    {"name": "Others", "state": "PENDING_COMMENT_HISTORY_RESEARCH"}
+  ],
+  "non_claims": [
+    "No record in this file grants editorial, archive, rights, formation, publication, membership, or deployment authority.",
+    "A relationship stage is not consent, and consent is not membership.",
+    "A contribution signal is not a Claim and cannot enter Greco Canon or Doctrine without the separate authority path.",
+    "The register does not assert public deployment of the Relationship OS or any production state."
+  ]
+}

@@ -66,6 +66,11 @@ Normative requirements use **MUST**, **SHOULD**, and **MAY**.
 14. [Worlds Builder crosswalk](./12-worlds-builder-crosswalk.md) — Greco as an originating World and the ownership boundaries across the Scend Worlds architecture.
 15. [Greco Continuity World Blueprint](./13-greco-continuity-world-blueprint.md) — proposed purpose, organism binding, roles, recurrence, recognition, memory, belonging, and formation requirements.
 16. [Greco-to-Sibling-World Formation Contract](./14-greco-sibling-world-formation-contract.md) — proposed provenance and earned-sovereignty seam for independently governed local Worlds.
+17. [World Knowledge and Continuity Substrate](./15-world-knowledge-continuity-substrate.md) — adopted generic kernel, World-profile boundary, scoped authority infrastructure, and mandatory Greco Removal/Sovereignty tests.
+18. [Master Implementation Plan](./16-master-implementation-plan.md) — project-wide end state, eight programs, first implementation slice, delivery phases, and deep architecture decisions.
+19. [Current Continuity State and Convergence Register](./17-current-continuity-state.md) — current chronology, public surfaces, operational boundaries, and the sole current work sequence.
+20. [Contributor and Authority State](./18-contributor-and-authority-state.md) — bounded relationship/contribution register with explicit consent, verification, and authority separation.
+21. [Book and Editorial Status Register](./19-editorial-status.md) — current maturity, authority, gates, and next actions without renaming historical artifacts.
 
 ## Decisions and working templates
 
@@ -75,6 +80,7 @@ Normative requirements use **MUST**, **SHOULD**, and **MAY**.
 - [Architecture decisions](./decisions/README.md)
 - [ADR-0001: Adopt the continuity loop](./decisions/ADR-0001-continuity-loop.md)
 - [ADR-0002: Recognize Greco as a World and incubate sovereign sibling Worlds](./decisions/ADR-0002-greco-world-and-sovereign-siblings.md)
+- [ADR-0003: Build reusable World Knowledge and Continuity infrastructure](./decisions/ADR-0003-world-knowledge-continuity-substrate.md)
 - [Source intake record](./templates/source-intake-record.md)
 - [Claim adjudication record](./templates/claim-adjudication-record.md)
 - [Local solution brief](./templates/local-solution-brief.md)
@@ -83,6 +89,8 @@ Normative requirements use **MUST**, **SHOULD**, and **MAY**.
 
 - [Credit Commons Vertical Slice 001](./proofs/credit-commons-slice-001/README.md) — one archive PDF carried through source identity, exact passages, claim classification, a concept prototype, and an Ask Nemo golden answer; stops before human ratification or public release.
 - [Credit Commons Slice 002 — Pre-Formation Traversal Proof](./proofs/credit-commons-slice-002/README.md) — extends Slice 001 through an executable internal traversal, explicit intent and consent boundary, and a synthetic `FORMATION_CANDIDATE`, with mechanical stops before authority, membership, formation, persistence, activation, deployment, or exchange.
+
+The [Current Continuity State and Convergence Register](./17-current-continuity-state.md) is the authoritative current-state and next-work pointer. The checkpoint resume sequence and the master plan remain retained evidence/target planning material and do not create a competing current queue.
 
 ## Authority order
 
@@ -98,6 +106,6 @@ This framework does not replace the project’s core source documents. When a co
 
 ## Immediate operating priority
 
-The next credible slice is archive registration and corpus ingestion, before new Prologue reconstruction or Looking Forward drafting. New evidence may change the basis, confidence, or attribution of material already under consideration.
+The next authorized work is to secure/register archive intake and prepare the bounded K-001 package, before new Prologue reconstruction or Looking Forward drafting. New evidence may change the basis, confidence, or attribution of material already under consideration. See the current convergence register for the full order and explicit stops.
 
 The archive workflow MUST preserve exact provenance and MUST NOT promote extracted material into Greco canon or project doctrine automatically.

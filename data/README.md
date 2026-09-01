@@ -4,6 +4,7 @@
 
 - `greco_relationships_hydrated.csv` is the canonical app-import seed.
 - `greco_relationships_hydrated.xlsx` is the human-review workbook.
+- Current Continuity and contributor signals that cannot be represented safely by the legacy single-stage schema are recorded separately in [`docs/contributor-state.json`](../docs/contributor-state.json); see [`docs/18-contributor-and-authority-state.md`](../docs/18-contributor-and-authority-state.md).
 
 The data is designed for Greco Continuity OS, not for automated mass outreach.
 

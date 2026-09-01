@@ -6,9 +6,33 @@ Deliver the smallest end-to-end evidence spine first. Do not begin with a broad 
 
 Each phase has an exit gate and an explicit non-claim. Sequence may change when evidence or risk changes, but gates may not be skipped silently.
 
-## Governing pre-formation order
+The project-wide program sequence is defined in the [Master Implementation Plan](./16-master-implementation-plan.md). All implementation is additionally constrained by the generic [World Knowledge and Continuity substrate](./15-world-knowledge-continuity-substrate.md): Greco is the first proving World, not a hard-coded product boundary.
 
-The following order governs the current work and overrides any backlog wording that could imply earlier formation:
+## Current convergence control
+
+The [Current Continuity State and Convergence Register](./17-current-continuity-state.md) is the sole authoritative current execution sequence. This roadmap describes target phases and retains checkpoint history; its phase text must not be read as permission to skip the current register’s `NOW`, `BLOCKED`, or `NOT AUTHORIZED` boundaries.
+
+The current order is:
+
+```text
+project convergence
+→ make accepted architecture durable
+→ register current Continuity / public / relationship context
+→ establish contribution and authority intake boundaries
+→ secure and register archive intake
+→ K-001 Credit Commons vertical
+→ public Compendium alpha
+→ Ask Nemo evidence mode
+→ Emergence handoff proof
+→ formation assessment
+→ stop before persistence
+```
+
+## Historical checkpoint pre-formation order
+
+The following order is retained from the stop-safe checkpoint. For current execution, use the convergence control above.
+
+The following order governed the checkpoint’s work and overrode backlog wording that could imply earlier formation:
 
 1. Complete **Credit Commons Slice 002 — Pre-Formation Traversal Proof** by extending Slice 001 through a versioned release candidate, Greco projection candidate, executable evidence traversal, explicit implementation-intent transition, consent-bound test handoff, and `FORMATION_CANDIDATE` test fixture.
 2. Subject the complete path to adversarial checks, including fail-closed behavior for ineligible public evidence, unsupported answer claims, missing or mismatched consent, inherited authority, membership, World persistence, runtime activation, deployment, and exchange.
@@ -72,6 +96,8 @@ Inventory is not extraction, authorship verification, rights clearance, or intel
 - exact citation resolver;
 - 25–50 carefully adjudicated passages around one priority concept;
 - processing and adjudication receipts.
+- minimal versioned World profile and policy resolution;
+- a non-Greco fixture for Greco Removal and Sovereignty tests.
 
 ### Exit gate
 
@@ -221,7 +247,7 @@ One or several cases do not establish universal efficacy.
 3. The exact Worlds Builder doctrine and candidate-contract baseline is commit- and hash-pinned.
 4. ADR-0001 has a readiness assessment of `NOT READY FOR ACCEPTANCE`; no decision or formation action is implied.
 
-### When work resumes
+### Historical checkpoint resume list
 
 1. Name the editorial and rights/publication authorities and resolve the exact Slice 002 `E3` blocker through approval, refusal, or durable deferral receipts.
 2. Produce typed-contract decisions for Greco release → Aether projection and Greco/Emergence → sibling formation; reuse or extend the pinned Worlds Builder contracts rather than duplicating them silently.
@@ -234,13 +260,15 @@ One or several cases do not establish universal efficacy.
 9. Select the next concept-heavy review cohort—producer-issued credit or redeemable claims is a strong candidate—and define 10–20 golden questions.
 10. Choose the minimal persistence and review-workbench approach through ADRs.
 
-### Next
+### Target roadmap after convergence
 
-1. Implement idempotent extraction for the selected formats.
-2. Build the source-to-passage review and adjudication path.
-3. Create the first versioned evidence release.
-4. Produce book/editorial evidence bundles.
-5. Prototype question and concept pages against the real evidence model.
+1. Produce the K-001 delivery package separating generic kernel fields from the Greco profile.
+2. Implement idempotent extraction for the selected formats.
+3. Build the source-to-passage review and adjudication path with World-scoped authority.
+4. Create the first versioned Greco evidence release through generic release contracts.
+5. Produce book/editorial evidence bundles.
+6. Prototype question and concept pages against the real evidence model.
+7. Run Greco Removal and Sovereignty tests before accepting any primitive as reusable infrastructure.
 
 ### Later
 

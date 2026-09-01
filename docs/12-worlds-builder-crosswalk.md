@@ -53,6 +53,8 @@ This evidence supports semantic qualification. Formal formation must still test 
 
 ## Product and authority ownership
 
+The following map is a Greco World profile projection over reusable capabilities. It does not make Greco the schema or authority model for other Worlds.
+
 ```text
 GRECO CONTINUITY WORLD
 │

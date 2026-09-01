@@ -6,6 +6,8 @@ Ask Nemo is the reasoning interface across the compendium. It helps a visitor mo
 
 Nemo is not the source of record, the canonical author, a rights authority, a community representative, or an autonomous deployment agent.
 
+Nemo is World-aware rather than Greco-specific. Before retrieval it MUST resolve the active World, constitutional/policy version, admissible releases, authority vocabulary, memory scope, and allowed tools. `Ask Nemo @ Greco` and `Ask Nemo @ another World` may behave differently without forking the reasoning infrastructure.
+
 ## The inquiry ladder
 
 | Rung | Visitor need | Nemo behavior | Output |
@@ -56,16 +58,19 @@ Nemo MUST make clear whether a sentence is:
 
 Proposed retrieval order:
 
-1. interpret the question and detect ambiguity;
-2. resolve people, works, concepts, dates, and desired depth;
-3. retrieve exact and graph-connected evidence;
-4. filter by publication permissions and requested context;
-5. rank for evidentiary fit, not semantic similarity alone;
-6. construct an answer from eligible passages;
-7. validate that each material claim has adequate support;
-8. render citations and authority labels;
-9. offer navigational choices;
-10. log a reproducibility receipt without retaining unnecessary private content.
+1. resolve active World and policy version;
+2. interpret the question and detect ambiguity;
+3. resolve people, works, concepts, dates, and desired depth within that World context;
+4. retrieve exact and graph-connected evidence from admissible releases;
+5. filter by publication permissions and requested context;
+6. rank for evidentiary fit, not semantic similarity alone;
+7. construct an answer from eligible passages and World-scoped claims;
+8. validate that each material claim has adequate support and permitted authority;
+9. render World-specific public labels without losing generic evidence semantics;
+10. offer navigational choices and any explicit boundary transition;
+11. log a reproducibility receipt without retaining unnecessary private content.
+
+Generic Nemo code MUST pass the Greco Removal Test. Its policy resolution MUST pass the Sovereignty Test by supporting a non-Greco World with different authority classes, ontology, release thresholds, and inquiry behavior.
 
 ## Citation behavior
 

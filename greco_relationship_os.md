@@ -41,6 +41,22 @@ One optimizes activity. The other optimizes outcomes.
 
 ## Operating Layers
 
+### State-separation rule
+
+The app’s relationship stage is only one operational axis. Current continuity and contributor signals are maintained in the bounded [`docs/contributor-state.json`](docs/contributor-state.json) register and its [human-readable explanation](docs/18-contributor-and-authority-state.md). Keep these fields separate:
+
+```text
+relationship stage
+≠ contribution signal
+≠ authority status
+≠ contact verification
+≠ consent / opt-in
+≠ public interaction
+≠ follow-up need
+```
+
+A public interaction or contribution offer is a signal for human review. It is not consent, membership, endorsement, rights clearance, or authority. The existing app remains human-gated and is not redesigned by this register.
+
 ### Layer 1: Relationship Intelligence
 
 For every person or organization, maintain:
@@ -224,4 +240,3 @@ Each morning:
 > Community without exchange is fragile.
 
 This is the movement-level bridge between Thomas Greco's world and the next generation's.
-

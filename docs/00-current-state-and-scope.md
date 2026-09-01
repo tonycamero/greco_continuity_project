@@ -2,7 +2,7 @@
 
 ## Current repository state
 
-As of 2026-08-13, this repository contains four distinct bodies of work.
+As of 2026-09-01, this repository contains four distinct bodies of work. The earlier 2026-08-13 state remains useful as a baseline; current chronology, public-surface, relationship, book, and execution status are maintained in the [Current Continuity State and Convergence Register](./17-current-continuity-state.md).
 
 ### Core project and book sources
 
@@ -50,6 +50,8 @@ The project website will become a living intellectual compendium, with Greco as 
 Ask Nemo will be the reasoning and navigation interface. It will meet people at lived questions, move them through evidence and intellectual lineage, help them imagine local applications, and—when readiness emerges—route them into a structured design and deployment path.
 
 The commercial and implementation path is part of the architecture. It MUST remain explicit and MUST NOT change the attribution or evidentiary status of the knowledge presented.
+
+The reusable product boundary is broader than Greco. The project will implement a World Knowledge and Continuity substrate that can support independently configured knowledge-bearing Worlds. Greco is its first proving World and reference profile.
 
 ## In scope
 

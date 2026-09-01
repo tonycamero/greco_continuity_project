@@ -171,3 +171,21 @@ The Greco Continuity World may help independently governed Worlds emerge from th
 The governing statement is:
 
 > The Greco Continuity World preserves and activates an intellectual lineage. It may help independently governed Worlds emerge from that lineage, but it neither confers their authority nor owns their participants, governance, outcomes, or local truth.
+
+## Article X — Infrastructure neutrality and World configuration
+
+Greco is the proving World for reusable knowledge and continuity infrastructure; it is not the product boundary of that infrastructure.
+
+Fundamental Compendium, contribution, evidence, adjudication, correction, release, inquiry, Nemo, and implementation-handoff primitives MUST NOT depend on Greco-specific terminology or authority. Greco meaning belongs in the Greco World profile, constitution, ontology, policy, corpus, and projection layers.
+
+Shared infrastructure MUST preserve:
+
+1. **World scope.** Every local authority, policy, vocabulary, release, contribution, and assertion is resolved within an explicit World context.
+2. **Local configuration.** A World may define its own authority classes, evidence rules, ontology, publication thresholds, contribution policy, Nemo behavior, memory, and public vocabulary.
+3. **No hidden Greco defaults.** A reusable component cannot require Greco Canon, Doctrine, concepts, roles, or implementation assumptions.
+4. **No platform sovereignty.** Reusable infrastructure supplies capability but does not become a World’s constitutional, editorial, or local-truth authority.
+5. **Portability and exit.** A World must be able to preserve its lawful identity, records, policies, and history without permanent subordination to Greco or a particular infrastructure provider.
+
+Every fundamental implementation MUST pass the Greco Removal Test and the Sovereignty Test defined in ADR-0003 before it can be accepted as reusable infrastructure.
+
+This article adopts an architecture boundary only. It does not form or persist a World, grant authority, authorize a public release, activate a runtime, or amend the authority rules in Articles I–IX.

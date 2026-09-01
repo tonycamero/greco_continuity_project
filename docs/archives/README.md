@@ -2,7 +2,7 @@
 
 ## Status
 
-- Manifest date: 2026-08-14
+- Manifest date: 2026-09-01
 - Custody mode: local immutable source files
 - Git policy: source archives are intentionally excluded from ordinary Git
 - External/off-machine backup: `NOT VERIFIED`
@@ -18,6 +18,26 @@ This manifest preserves identity and custody status without placing 1.7 GB of so
 | `wetransfer_wetransfer1-tony-2026-8-5_2026-08-05_2225.zip` | 1,581,101,303 | `8af2fc3e77713c4be4644efa459832193e3cfcd1caa517dc08d33bbccce25a5c` | 2026-08-06 09:32:18 -07:00 | `REVIEWABLE_NOT_INGESTED` |
 
 Hashes were recomputed from the local files on 2026-08-14 and matched the previously recorded identities.
+
+## Registered archive-area artifact: Ken continuity document
+
+The following non-container artifact is registered for identity and custody only. It is not admitted to Greco Canon or Doctrine, and it is not treated as final public copy.
+
+| Local filename | Bytes | SHA-256 | Observed file timestamp | Package metadata | Status |
+|---|---:|---|---|---|---|
+| `THG-The Work Continues _kr.docx` | 22,416 | `25e9c2f00049631a64b0bb01992da67bc58625a50d0266fd842094c76df2a95d` | 2026-08-31 09:48:31 -07:00 | DOCX; no title; creator/last modified by `Ken Ri`; revision `7`; internal created `2026-08-31T03:31:00Z`, modified `2026-08-31T03:44:00Z` | `REGISTERED_LOCAL_ONLY` |
+
+Observed source indicators are limited to the filename suffix `_kr`, the document signature `Ken Richings (assistant to Tom)`, and the package metadata `Ken Ri`. Sender, custody transfer, and identity normalization are not independently established by this repository. The document was inspected read-only through its DOCX metadata and text part; it was not rewritten or admitted as a manuscript or public release.
+
+| Intake field | Current observation |
+|---|---|
+| Sender/source | `ASSERTED_BUT_UNVERIFIED` — filename, signature, and metadata indicators only |
+| Custody | Original present locally under `docs/archives/`; not externally backed up or tracked by Git |
+| Authenticity | `UNVERIFIED` |
+| Rights | `UNRESOLVED` — no permission or rights-holder receipt registered |
+| Editorial status | `UNREVIEWED_WORKING_SOURCE` — chronology/context signal only; not final public copy |
+| Canon/Doctrine status | `NOT_ADMITTED` |
+| Processing scope | Metadata and read-only text inspection only; no broad archive extraction |
 
 ## Container findings
 
@@ -49,6 +69,7 @@ The `.gitignore` excludes:
 
 ```text
 /docs/archives/*.zip
+/docs/archives/*.docx
 *:Zone.Identifier
 ```
 

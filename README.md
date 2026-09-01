@@ -8,6 +8,8 @@ The project began as publishing support for Thomas H. Greco Jr.'s revised work, 
 
 The comprehensive vision-to-implementation framework is maintained in [`docs/README.md`](docs/README.md). It governs archive ingestion, the evidence and authority model, the public intellectual compendium, Ask Nemo, the Emergence Sequence handoff, deployment interfaces, governance, phased delivery, and verification.
 
+Current chronology, public-surface truth, relationship/contributor state, editorial maturity, and the authoritative next-work sequence are maintained in [`docs/17-current-continuity-state.md`](docs/17-current-continuity-state.md).
+
 ## Operating Premise
 
 The scarce resource is judgment, not message volume.

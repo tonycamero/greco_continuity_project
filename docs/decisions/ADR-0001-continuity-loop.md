@@ -34,6 +34,8 @@ Any acceptance of this ADR is subordinate to the [Constitutional Boundaries](../
 
 It is also subordinate to [ADR-0002](./ADR-0002-greco-world-and-sovereign-siblings.md): the loop operates within the Greco Continuity World and may incubate sovereign sibling Worlds, but it is not one product-owned authority chain.
 
+It is additionally subordinate to [ADR-0003](./ADR-0003-world-knowledge-continuity-substrate.md): the Greco loop is the first reference implementation of reusable World Knowledge and Continuity infrastructure, not a Greco-specific platform architecture.
+
 ## Ratification prerequisite
 
 ADR-0001 MUST remain `PROPOSED` until:
@@ -87,6 +89,7 @@ Rejected because infrastructure without intellectual, institutional, and local-r
 
 ## Evidence required for acceptance
 
+- ADR-0003 is an accepted architectural constraint for generic/profile separation, but it does not satisfy the independent evidence and authority prerequisites below;
 - project-owner confirmation of the loop and commercial transition;
 - confirmation of the attribution and evidence model by editorial authority;
 - confirmation that book and Greco canon authority remain external to automated ingestion;

@@ -8,6 +8,8 @@ The system MUST keep **attribution class** separate from **evidence maturity**.
 
 The [Constitutional Boundaries](./CONSTITUTION.md) add a third non-substitution rule: corpus authority and implementation evidence remain in different systems. Neither axis may be upgraded by a deployment or field outcome.
 
+These codes are the Greco World profile’s authority vocabulary. Reusable infrastructure MUST model generic evidence maturity, statement form, scoped authority, and display vocabulary separately; it MUST NOT hard-code `GC`, `GD`, or other Greco labels as universal World semantics.
+
 ## Attribution classes
 
 | Code | Class | Meaning | Public use |
@@ -73,6 +75,10 @@ A claim record MUST:
 - record who or what created the claim and who adjudicated it;
 - retain uncertainty and alternative readings;
 - never use an AI-generated summary as source evidence.
+
+Claim adjudication is independent of source publication status. A published source may support an ambiguous or reconstructed proposition; an unpublished direct source may support a clear source-bound assertion. Passage is the atomic evidence unit and claim is the atomic reasoning unit.
+
+Every generic claim record MUST carry explicit World scope for its authority classification, while source and passage identity may remain portable where their custody and rights permit.
 
 ## Provenance rules
 
